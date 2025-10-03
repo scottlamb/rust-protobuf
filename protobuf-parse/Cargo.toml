@@ -19,7 +19,7 @@ tempfile  = "3.2.0"
 log       = "0.4"
 which     = "4.0"
 anyhow    = "1.0.53"
-thiserror = "1.0.30"
+thiserror = { workspace = true }
 indexmap  = "2.0.0"
 
 protobuf = { path = "../protobuf", version = "=3.7.2" }

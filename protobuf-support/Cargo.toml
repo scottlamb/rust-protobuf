@@ -18,7 +18,7 @@ bench = false
 [features]
 
 [dependencies]
-thiserror = "1.0.30"
+thiserror = { workspace = true }
 
 [package.metadata.docs.rs]
 all-features = true
